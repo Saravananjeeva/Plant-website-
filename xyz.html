@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Plant Layout</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: Arial, sans-serif;
+    }
+
+    .section {
+      display: flex;
+    }
+
+    .left {
+      background-color: #e6f4e8;
+      padding: 60px 40px;
+      flex: 1;
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+
+    /*.left::before {
+      content: "";
+      position: absolute;
+      top: 40px;
+      right: -20px;
+      width: 50px;
+      height: 20px;
+      background-color: #2e7d32;
+      border-radius: 10px;
+    }
+*/
+    .left h1 {
+      font-size: 2rem;
+      font-weight: bold;
+      color: #1b5e20;
+      margin-bottom: 20px;
+    }
+
+    .left p {
+      font-size: 1rem;
+      color: #333;
+      margin-bottom: 30px;
+      line-height: 1.5;
+    }
+
+    .left button {
+      background-color: #43a047;
+      color: white;
+      border: none;
+      padding: 12px 24px;
+      font-size: 1rem;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+
+    .right {
+      flex: 1;
+      overflow: hidden;
+    }
+
+    .right img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    @media (max-width: 768px) {
+      .section {
+        flex-direction: column;
+      }
+
+      .right img {
+        height: auto;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="section">
+    <div class="left">
+      <h1>A small plant can give a big peace</h1>
+      <p>
+        Welcome to our website dedicated to the world of nursery plants! We are passionate about providing you with high-quality, healthy plants for your garden, landscape, or indoor space.
+      </p>
+      <button>Explore More</button>
+    </div>
+    <div class="right">
+      <img src="pics/plant1.jpg" alt="Woman holding plant">
+    </div>
+  </div>
+</body>
+</html>

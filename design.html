@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Plant Website</title>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Roboto', sans-serif;
+    }
+    body {
+      line-height: 1.6;
+    }
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 10px 5%;
+      background: white;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+      margin: 0%;
+    }
+    div img{
+      height: 130px;
+      width: px;
+    }
+    nav a {
+      margin: 0 15px;
+      text-decoration: none;
+      color: #333;
+      border: 2px solid green;
+      padding: 5px;
+      border-radius: 5px;
+    }
+    .btn {
+      background: green;
+      color: white;
+      padding: 10px 20px;
+      border: none;
+      border-radius: 5px;
+    }
+    .hero {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 50px 10%;
+      background: #e3f7e3;
+    }
+    .hero-text {
+      max-width: 50%;
+    }
+    .hero-text h1 {
+      font-size: 2rem;
+      margin-bottom: 20px;
+    }
+    .hero-text p {
+      margin-bottom: 20px;
+    }
+    .services, .quality, .faq, .testimonials, .newsletter {
+      padding: 60px 10%;
+    }
+    .services h2, .quality h2, .faq h2, .testimonials h2 {
+      text-align: center;
+      margin-bottom: 40px;
+    }
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+      gap: 20px;
+    }
+    span{
+      margin-right: 5px;
+      padding-left: 25px;
+    }
+    .service-box img {
+      width: 100%;
+      border-radius: 10px;
+    }
+    .faq {
+      background: #e3f7e3;
+    }
+    .faq-box {
+      background: white;
+      padding: 20px;
+      margin-bottom: 15px;
+      border-left: 5px solid green;
+    }
+    .testimonials {
+      background: #f47c6c;
+      color: white;
+    }
+    .testimonial-boxes {
+      display: flex;
+      justify-content: space-around;
+      gap: 20px;
+    }
+    .testimonial {
+      background: white;
+      color: black;
+      padding: 20px;
+      border-radius: 10px;
+      text-align: center;
+      width: 30%;
+    }
+    .newsletter {
+      background: #f3f3f3;
+      text-align: center;
+    }
+    .newsletter input {
+      padding: 10px;
+      width: 250px;
+      border: 1px solid #ccc;
+      margin-right: 10px;
+      border-radius: 5px;
+    }
+    .newsletter .btn {
+      background: green;
+    }
+    @media (max-width: 768px) {
+      .hero {
+        flex-direction: column;
+      }
+      .hero-text, .hero img {
+        max-width: 100%;
+      }
+      .testimonial {
+        width: 100%;
+      }
+      .testimonial-boxes {
+        flex-direction: column;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo"><img src="pics/plantlg.jpg" alt=""></div>
+    <nav>
+      <a href="#">Product</a>
+      <a href="#">Service</a>
+      <a href="#">Blog</a>
+      <a href="#">App</a>
+    </nav>
+    <button class="btn">Get Started</button>
+  </header>
+
+  <section class="hero">
+    <div class="hero-text">
+      <h1>A small plant can give a big peace</h1>
+      <p>We focus on indoor and outdoor plants to help bring greenery and calm to your living and working spaces.</p>
+      <button class="btn">Explore Now</button>
+    </div>
+    <img src="pics/3001.jpg"alt="Plant Image">
+  </section>
+
+  <section class="services">
+    <h2>Our services</h2>
+    <div class="services-grid">
+      <div class="service-box"><img src="pics/serv1.jpg" alt="Service 1">
+             <span>Plant Care</span>
+      </div>
+      <div class="service-box"><img src="pics/serv2.jpg" alt="Service 2">
+         <span>OutDoor Planning</span>
+      </div>
+      <div class="service-box"><img src="pics/serv3.jpg" alt="Service 3">
+         <span>Plant Delivery</span>
+      </div>
+      <div class="service-box"><img src="pics/serv4.jpg" alt="Service 4">
+         <span>InDoor Planning</span>
+      </div>
+      <div class="service-box"><img src="pics/serv5.jpg" alt="Service 5">
+         <span>Coming Soon..</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="quality">
+    <h2>We provide quality and quantity of service</h2>
+    <p style="text-align:center; max-width: 700px; margin: auto;">Our mission is to provide services for people who love plants and farming. We ensure top-notch quality and convenience at all times.</p>
+  </section>
+
+  <section class="faq">
+    <h2>Frequently asked question</h2>
+    <div class="faq-box">
+      <strong>Why Potuswale exist as a service?</strong>
+      <p>To help people get greenery, modify flower gardens, and more. Try our service today!</p>
+    </div>
+    <div class="faq-box">
+      <strong>How do we manage indoor plants?</strong>
+    </div>
+    <div class="faq-box">
+      <strong>What is Urbanic?</strong>
+    </div>
+  </section>
+
+  <section class="testimonials">
+    <h2>Testimonials</h2>
+    <div class="testimonial-boxes">
+      <div class="testimonial">
+        <p>"The customer service was great and I am very happy with my new indoor plant!"</p>
+        <strong>- Person 1</strong>
+      </div>
+      <div class="testimonial">
+        <p>"I love the design and quick delivery. Plants are super fresh!"</p>
+        <strong>- Person 2</strong>
+      </div>
+      <div class="testimonial">
+        <p>"This experience changed my view on gardening. Totally recommend!"</p>
+        <strong>- Person 3</strong>
+      </div>
+    </div>
+  </section>
+
+  <section class="newsletter">
+    <h2>Join our newsletter</h2>
+    <input type="email" placeholder="Enter email address">
+    <button class="btn">Get started</button>
+    <p style="margin-top: 10px;">nayan@design.com</p>
+  </section>
+</body>
+</html>
